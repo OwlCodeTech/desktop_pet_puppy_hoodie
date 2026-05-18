@@ -1,0 +1,93 @@
+{
+  "id": "desktop_pet_puppy_hoodie",
+  "displayName": "Puppy Hoodie Desktop Pet",
+  "description": "A sleepy puppy-hoodie desktop pet with black glasses, blue tones, and a MacBook tucked under one arm.",
+  "spritesheetPath": "spritesheet.webp",
+  "animation": {
+    "schema": "hatch-pet-v2",
+    "cellWidth": 192,
+    "cellHeight": 208,
+    "columns": 8,
+    "rows": 9,
+    "states": {
+      "idle": {
+        "frames": 6,
+        "row": 0,
+        "loop": true,
+        "frameDuration": 180,
+        "next": "idle"
+      },
+      "running-right": {
+        "frames": 8,
+        "row": 1,
+        "loop": true,
+        "frameDuration": 100,
+        "next": "idle"
+      },
+      "running-left": {
+        "frames": 8,
+        "row": 2,
+        "loop": true,
+        "frameDuration": 100,
+        "next": "idle"
+      },
+      "waving": {
+        "frames": 4,
+        "row": 3,
+        "loop": false,
+        "frameDuration": 150,
+        "next": "idle"
+      },
+      "jumping": {
+        "frames": 5,
+        "row": 4,
+        "loop": false,
+        "frameDuration": 120,
+        "next": "idle"
+      },
+      "failed": {
+        "frames": 8,
+        "row": 5,
+        "loop": false,
+        "frameDuration": 150,
+        "next": "idle"
+      },
+      "waiting": {
+        "frames": 6,
+        "row": 6,
+        "loop": true,
+        "frameDuration": 200,
+        "next": "idle"
+      },
+      "running": {
+        "frames": 6,
+        "row": 7,
+        "loop": true,
+        "frameDuration": 120,
+        "next": "idle"
+      },
+      "review": {
+        "frames": 6,
+        "row": 8,
+        "loop": true,
+        "frameDuration": 160,
+        "next": "idle"
+      }
+    },
+    "features": {
+      "companion": {
+        "tearDrop": true,
+        "thoughtBubble": true,
+        "workProps": true,
+        "macbookProp": true,
+        "magicBroom": false
+      },
+      "effects": {
+        "squashAndStretch": true,
+        "brightnessPulse": true,
+        "rotationSway": true,
+        "broomPoseCycles": false
+      }
+    }
+  }
+}
